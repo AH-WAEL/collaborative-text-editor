@@ -21,7 +21,7 @@ mvn package
 java -cp target/collaborative-editor-1.0-SNAPSHOT.jar com.collabeditor.server.ServerMain
 ```
 
-Then start one client per person, each in its own terminal:
+The server listens on port 8080. Then start one client per person, each in its own terminal:
 
 ```bash
 mvn javafx:run
