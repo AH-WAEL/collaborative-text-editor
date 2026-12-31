@@ -29,7 +29,7 @@ mvn javafx:run
 
 ## Limits
 
-Documents live in the server's memory, so they are lost when it stops. There are no accounts, and traffic isn't encrypted.
+Documents live in the server's memory, so they are lost when the server stops. There are no accounts, and traffic isn't encrypted.
 
 ## Team
 
